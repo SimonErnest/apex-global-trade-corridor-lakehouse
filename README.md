@@ -81,7 +81,10 @@ flowchart LR
 * **90-Corridor Profit vs. Transit Scatter Plot:** Evaluates every bilateral route by `Avg Transit Days` (X-axis) and `Corridor Margin %` (Y-axis), sized by `Total Tonnage` and colored by `Origin Region`.
 * **National Export vs. Import Scorecard:** Compares export tonnage, import volume, and net profit margins across all 10 countries.
 
-![Apex Global Freight AI/BI Dashboard](assets/global_trade_dashboard.png)
+<img width="1330" height="662" alt="P051" src="https://github.com/user-attachments/assets/b6ef9e4b-162b-4e17-8896-619389c430f6" />
+<img width="1325" height="695" alt="P052" src="https://github.com/user-attachments/assets/4d24e2ba-db06-4591-aa79-706178df5dd5" />
+
+
 
 ### Self-Service Analytics with Databricks Genie
 Connected to `global_trade_metrics`, `gold_sankey_trade_flows`, `gold_scatter_corridor_matrix`, and `gold_country_trade_balance` to answer natural-language questions such as:
@@ -89,4 +92,8 @@ Connected to `global_trade_metrics`, `gold_sankey_trade_flows`, `gold_scatter_co
 * *"Compare total export tonnage and net profit across Germany, France, Spain, and England."*
 * *"How do customs delay hours impact net profit margins for shipments into Japan, Australia, and the United Arab Emirates?"*
 
-![Apex Global Freight Genie Space](assets/global_trade_genie.png)
+<img width="985" height="628" alt="GP051" src="https://github.com/user-attachments/assets/5b1452f3-1e5c-437b-8e77-47c9ac38d895" />
+<img width="1115" height="509" alt="GP052" src="https://github.com/user-attachments/assets/f6ee9c63-d4ba-4ed6-ad77-ee66471943e3" />
+<img width="984" height="551" alt="GP053" src="https://github.com/user-attachments/assets/26b236f0-7d6f-4b8f-92bb-9c12ad6d8397" />
+<img width="985" height="497" alt="GP054" src="https://github.com/user-attachments/assets/11d58fa5-d879-4a57-b59f-77b9b0f7633f" />
+
