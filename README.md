@@ -90,7 +90,6 @@ flowchart LR
 Connected to `global_trade_metrics`, `gold_sankey_trade_flows`, `gold_scatter_corridor_matrix`, and `gold_country_trade_balance` to answer natural-language questions such as:
 * *"Which trade corridors originating from Kenya, Tanzania, and Uganda generate the highest net profit margin?"*
 * *"Compare total export tonnage and net profit across Germany, France, Spain, and England."*
-* *"How do customs delay hours impact net profit margins for shipments into Japan, Australia, and the United Arab Emirates?"*
 
 <img width="985" height="628" alt="GP051" src="https://github.com/user-attachments/assets/5b1452f3-1e5c-437b-8e77-47c9ac38d895" />
 <img width="1115" height="509" alt="GP052" src="https://github.com/user-attachments/assets/f6ee9c63-d4ba-4ed6-ad77-ee66471943e3" />
